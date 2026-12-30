@@ -1,0 +1,9 @@
+title: DataLakeAI
+description: 数据工程 · 数据库 · AI 工程实践
+lang: zh-CN
+url: "https://datalakeai.github.io"
+baseurl: ""
+markdown: kramdown
+permalink: /posts/:year/:month/:day/:title/
+exclude:
+  - README.md
