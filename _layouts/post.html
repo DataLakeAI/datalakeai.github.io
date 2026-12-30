@@ -1,0 +1,4 @@
+---
+layout: default
+---
+<article class="article"><a href="{{ '/' | relative_url }}#articles">← 返回文章列表</a><div style="margin-top:28px" class="kicker">TECHNICAL NOTES</div><h1>{{ page.title | escape }}</h1><div class="meta">{{ page.date | date: "%Y-%m-%d" }} · {{ page.category | default: "技术笔记" | escape }}</div><div class="prose">{{ content }}</div></article>
